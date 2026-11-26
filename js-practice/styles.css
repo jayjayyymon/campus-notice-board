@@ -1,0 +1,11 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  font-family: "Courier New", Courier, monospace;
+}
+#search {
+  padding: 10px;
+  border-radius: 10px;
+  border: solid 1px black;
+}

@@ -15,7 +15,7 @@ body {
 
 .container {
   display: flex;
-  gap: 20px;
+  gap: 15px;
   width: fit-content;
   flex-wrap: wrap;
 }
@@ -24,8 +24,12 @@ img {
   max-width: 300px;
   aspect-ratio: 16/9;
   border: solid lightgray 1px;
-  /*border-radius: 8px;*/
-  /*box-shadow: 0px 4px 12px 0px rgba(0, 0, 0, 0.15);*/
+  transition: transform 0.3s ease-in-out;
+  border-radius: 8px;
+}
+
+img:hover {
+  transform: scale(1.05);
 }
 
 .week {
@@ -33,10 +37,6 @@ img {
   flex: 1;
   flex-wrap: wrap;
   flex-direction: column;
-}
-
-.week a {
-  margin-top: auto;
 }
 
 h1 {
