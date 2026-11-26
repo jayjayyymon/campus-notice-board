@@ -17,6 +17,10 @@
           <li><a href="#notices">Notices</a></li>
           <li><a href="#deadlines">Deadlines</a></li>
           <li><a href="#submit">Post a notice</a></li>
+          <li>
+            <button id="regBtn" type="button">Register</button>
+          </li>
+          <li><button id="loginBtn" type="button">Log In</button></li>
         </ul>
       </nav>
     </header>
@@ -91,6 +95,50 @@
     <footer>
       <p>Eastern Visayas State University</p>
     </footer>
+
+    <div id="registerForm">
+      <section id="register" class="screen hidden">
+        <form id="regForm" class="card">
+          <button id="exit2"><img src="./x.svg" alt="Exit" /></button>
+          <div class="formLogo">
+            <img src="./logo.png" alt="EVSU Logo" />
+            <h2>Create account</h2>
+          </div>
+          <input name="name" placeholder="Name" />
+          <input name="email" type="email" placeholder="Email" />
+          <input name="password" type="password" placeholder="Password" />
+          <input
+            name="confirm"
+            type="password"
+            placeholder="Confirm password"
+          />
+          <button>Register</button>
+          <p id="regMsg" class="message"></p>
+          <a href="#" id="toLogin">I have an account</a>
+        </form>
+      </section>
+    </div>
+
+    <div id="loginForm">
+      <section id="login" class="screen hidden">
+        <form id="logForm" class="card">
+          <button id="exit2"><img src="./x.svg" alt="Exit" /></button>
+          <div class="formLogo">
+            <img src="./logo.png" alt="EVSU logo" />
+            <h2>Log in</h2>
+          </div>
+          <input name="email" type="email" placeholder="Email" />
+          <input name="password" type="password" placeholder="Password" />
+          <button>Log in</button>
+          <p id="logMsg" class="message"></p>
+          <a href="#" id="toRegister">Create an account</a>
+        </form>
+      </section>
+      <section id="welcome" class="screen hidden">
+        <h2 id="welcomeText"></h2>
+        <button id="logout">Log out</button>
+      </section>
+    </div>
     <script type="module" src="./main.js"></script>
   </body>
 </html>

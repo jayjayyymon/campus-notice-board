@@ -41,3 +41,17 @@ search.addEventListener("input", () => {
   const matches = notices.filter((n) => n.title.toLowerCase().includes(text));
   render(matches);
 });
+
+const regBtn = document.querySelector("#regBtn");
+const regForm = document.querySelector("#registerForm");
+
+regBtn.addEventListener("click", () => {
+  regForm.style.display = "block";
+});
+
+const loginBtn = document.querySelector("#loginBtn");
+const loginForm = document.querySelector("#loginForm");
+
+loginBtn.addEventListener("click", () => {
+  loginForm.style.display = "block";
+});

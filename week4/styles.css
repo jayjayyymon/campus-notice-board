@@ -74,6 +74,7 @@ nav ul {
   flex-wrap: wrap;
   gap: 8px 16px;
   list-style: none;
+  align-items: center;
   padding: 0;
   font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
 }
@@ -194,6 +195,64 @@ button:hover {
 img {
   max-width: 100%;
   height: auto;
+}
+
+.card {
+  display: grid;
+  gap: 0.75rem;
+  padding: 1.5rem;
+  width: min(90vw, 320px);
+  border-radius: 12px;
+  background: var(--surface);
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+input,
+button {
+  padding: 5px;
+  border-radius: 6px;
+  border: 1px solid #999;
+}
+button {
+  background: var(--accent);
+  color: #1c1c22;
+  cursor: pointer;
+}
+.message {
+  margin: 0;
+  color: #c92a2a;
+}
+
+#registerForm,
+#loginForm {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.formLogo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.formLogo img {
+  max-width: 100%;
+  width: 80px;
+  height: auto;
+}
+
+#exit1,
+#exit2 {
+  background-color: transparent;
+  border: transparent;
+  position: relative;
+  left: 90%;
+  width: 30px;
 }
 
 /* The last rule won because CSS reads from top to bottom and if there are two rules with the same specificty it follows the later one */
