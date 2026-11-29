@@ -225,13 +225,16 @@ button {
   color: #c92a2a;
 }
 
-#registerForm,
-#loginForm {
-  display: none;
+.shown {
+  display: block;
   position: fixed;
   inset: 0;
   z-index: 10;
   background: rgba(0, 0, 0, 0.6);
+}
+
+.hidden {
+  display: none;
 }
 
 .formLogo {
@@ -246,8 +249,7 @@ button {
   height: auto;
 }
 
-#exit1,
-#exit2 {
+.exit {
   background-color: transparent;
   border: transparent;
   position: relative;

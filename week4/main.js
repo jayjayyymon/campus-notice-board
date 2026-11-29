@@ -42,16 +42,17 @@ search.addEventListener("input", () => {
   render(matches);
 });
 
-const regBtn = document.querySelector("#regBtn");
-const regForm = document.querySelector("#registerForm");
+const screens = document.querySelectorAll(".screen");
+const show = (id) => {
+  screens.forEach((s) => {
+    s.classList.toggle("hidden", s.id !== id);
+  });
+};
 
-regBtn.addEventListener("click", () => {
-  regForm.style.display = "block";
-});
-
-const loginBtn = document.querySelector("#loginBtn");
-const loginForm = document.querySelector("#loginForm");
-
-loginBtn.addEventListener("click", () => {
-  loginForm.style.display = "block";
+document.addEventListener("click", (b) => {
+  const id = b.target.id;
+  if (id === "regBtn") show("register");
+  if (id === "loginBtn") show("login");
+  if (id === "toLogin") show("login");
+  if (id === "toRegister") show("register");
 });
