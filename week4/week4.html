@@ -20,7 +20,12 @@
           <li>
             <button id="regBtn" type="button">Register</button>
           </li>
-          <li><button id="loginBtn" type="button">Log In</button></li>
+          <li>
+            <button id="loginBtn" type="button">Log In</button>
+          </li>
+          <li>
+            <button id="logoutBtn" type="button" class="hidden">Log Out</button>
+          </li>
         </ul>
       </nav>
     </header>
@@ -95,7 +100,6 @@
     <footer>
       <p>Eastern Visayas State University</p>
     </footer>
-
     <section id="register" class="overlay hidden">
       <form id="regForm" class="card">
         <button id="exit1" type="button">
@@ -131,15 +135,13 @@
         <a href="#" id="toRegister">Create an account</a>
       </form>
     </section>
-    <section id="welcome" class="screen hidden">
-      <h2 id="welcomeText"></h2>
-      <button id="logout">Log out</button>
-    </section>
 
-    <section id="splash" class="screen hidden">
-      <h1 class="splashlogo">EVSU Notice Board</h1>
-      <div class="loader"></div>
-    </section>
+    <div id="splashOverlay" class="hidden">
+      <section id="splash" class="screen">
+        <h1 class="splashlogo">EVSU Notice Board</h1>
+        <div class="loader"></div>
+      </section>
+    </div>
     <script type="module" src="./main.js"></script>
   </body>
 </html>

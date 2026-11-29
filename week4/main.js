@@ -55,7 +55,9 @@ const show = (id) => {
 
 const registerOverlay = document.querySelector("#register");
 
-document.querySelector("#regBtn").addEventListener("click", () => {
+const regBtn = document.querySelector("#regBtn");
+
+regBtn.addEventListener("click", () => {
   registerOverlay.classList.remove("hidden");
 });
 
@@ -65,7 +67,8 @@ document.querySelector("#exit1").addEventListener("click", () => {
 
 const loginOverlay = document.querySelector("#login");
 
-document.querySelector("#loginBtn").addEventListener("click", () => {
+const loginBtn = document.querySelector("#loginBtn");
+loginBtn.addEventListener("click", () => {
   loginOverlay.classList.remove("hidden");
 });
 
@@ -105,7 +108,8 @@ regForm.addEventListener("submit", (e) => {
     ];
     localStorage.setItem("users", JSON.stringify(users));
     regForm.reset();
-    show("login");
+    registerOverlay.classList.add("hidden");
+    loginOverlay.classList.remove("hidden");
   } catch (error) {
     regMsg.textContent = error.message;
   }
@@ -113,16 +117,37 @@ regForm.addEventListener("submit", (e) => {
 
 const logForm = document.querySelector("#logForm");
 const logMsg = document.querySelector("#logMsg");
-const hello = document.querySelector("#welcomeText");
+const logoutBtn = document.querySelector("#logoutBtn");
 logForm.addEventListener("submit", (e) => {
   e.preventDefault();
   const f = logForm.elements;
   const mail = f.email.value.trim().toLowerCase();
   const user = getUsers().find((u) => u.email === mail);
   if (user?.password === f.password.value) {
-    hello.textContent = `Welcome, ${user.name}!`;
-    show("welcome");
+    const splashScreen = document.querySelector("#splashOverlay");
+    login.classList.add("hidden");
+    splashScreen.classList.toggle("hidden");
+    regBtn.classList.add("hidden");
+    loginBtn.classList.add("hidden");
+    logoutBtn.classList.remove("hidden");
+    setTimeout(() => splashScreen.classList.toggle("hidden"), 2000);
   } else {
     logMsg.textContent = "Wrong email or password";
   }
 });
+
+logoutBtn.addEventListener("click", () => {
+  const splashScreen = document.querySelector("#splashOverlay");
+  splashScreen.classList.toggle("hidden");
+  regBtn.classList.remove("hidden");
+  loginBtn.classList.remove("hidden");
+  logoutBtn.classList.add("hidden");
+  setTimeout(() => splashScreen.classList.toggle("hidden"), 2000);
+});
+
+//TO DO:
+//Add hidden class to splash and home screen
+//Hide home screen and show splash
+//afterwards, show screen and hide splash after a delay
+//add dark/light mode toggle
+//submit
