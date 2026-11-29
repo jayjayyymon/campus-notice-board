@@ -145,6 +145,21 @@ logoutBtn.addEventListener("click", () => {
   setTimeout(() => splashScreen.classList.toggle("hidden"), 2000);
 });
 
+const root = document.documentElement;
+const toggle = document.querySelector("#themeToggle");
+const setTheme = (name) => {
+  const dark = name === "dark";
+  root.dataset.theme = name;
+  toggle.textContent = dark ? "Light" : "Dark";
+  localStorage.setItem("theme", name);
+};
+const systemDark = matchMedia("(prefers-color-scheme: dark)").matches;
+const saved = localStorage.getItem("theme");
+setTheme(saved ?? (systemDark ? "dark" : "light"));
+toggle.onclick = () => {
+  const dark = root.dataset.theme === "dark";
+  setTheme(dark ? "light" : "dark");
+};
 //TO DO:
 //Add hidden class to splash and home screen
 //Hide home screen and show splash

@@ -13,6 +13,17 @@
   --badge-gray: #6b5b5b;
 }
 
+[data-theme="dark"] {
+  --primary: #7a0000;
+  --primary-dark: #5c0000;
+  --accent: #f5b800;
+  --accent-soft: #3a2f0a;
+  --bg: #161111;
+  --surface: #211919;
+  --text: #f3ebe6;
+  --border: #3a2d2d;
+}
+
 @media (min-width: 600px) {
   #notices {
     grid-template-columns: repeat(2, 1fr);
@@ -84,7 +95,7 @@ nav li {
   margin-left: auto;
 }
 nav a {
-  color: var(--accent-soft);
+  color: var(--accent);
   text-decoration: none;
 }
 nav a:hover {
