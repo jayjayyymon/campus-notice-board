@@ -225,7 +225,10 @@ button {
   color: #c92a2a;
 }
 
-.shown {
+.hidden {
+  display: none;
+}
+.overlay {
   display: block;
   position: fixed;
   inset: 0;
@@ -233,7 +236,7 @@ button {
   background: rgba(0, 0, 0, 0.6);
 }
 
-.hidden {
+.overlay.hidden {
   display: none;
 }
 
@@ -249,12 +252,31 @@ button {
   height: auto;
 }
 
-.exit {
+#exit1,
+#exit2 {
   background-color: transparent;
   border: transparent;
   position: relative;
   left: 90%;
   width: 30px;
+}
+
+.splashlogo {
+  font-size: 3rem;
+  margin: 0;
+}
+.loader {
+  width: 40px;
+  height: 40px;
+  border: 4px solid var(--card);
+  border-top-color: var(--accent);
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
 }
 
 /* The last rule won because CSS reads from top to bottom and if there are two rules with the same specificty it follows the later one */

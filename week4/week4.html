@@ -96,49 +96,50 @@
       <p>Eastern Visayas State University</p>
     </footer>
 
-    <div id="registerForm">
-      <section id="register" class="screen hidden shown">
-        <form id="regForm" class="card">
-          <button class="exit"><img src="./x.svg" alt="Exit" /></button>
-          <div class="formLogo">
-            <img src="./logo.png" alt="EVSU Logo" />
-            <h2>Create account</h2>
-          </div>
-          <input name="name" placeholder="Name" />
-          <input name="email" type="email" placeholder="Email" />
-          <input name="password" type="password" placeholder="Password" />
-          <input
-            name="confirm"
-            type="password"
-            placeholder="Confirm password"
-          />
-          <button>Register</button>
-          <p id="regMsg" class="message"></p>
-          <a href="#" id="toLogin">I have an account</a>
-        </form>
-      </section>
-    </div>
+    <section id="register" class="overlay hidden">
+      <form id="regForm" class="card">
+        <button id="exit1" type="button">
+          <img src="./x.svg" alt="Exit" />
+        </button>
+        <div class="formLogo">
+          <img src="./logo.png" alt="EVSU Logo" />
+          <h2>Create account</h2>
+        </div>
+        <input name="name" placeholder="Name" />
+        <input name="email" type="email" placeholder="Email" />
+        <input name="password" type="password" placeholder="Password" />
+        <input name="confirm" type="password" placeholder="Confirm password" />
+        <button>Register</button>
+        <p id="regMsg" class="message"></p>
+        <a href="#" id="toLogin">I have an account</a>
+      </form>
+    </section>
 
-    <div id="loginForm">
-      <section id="login" class="screen hidden shown">
-        <form id="logForm" class="card">
-          <button class="exit"><img src="./x.svg" alt="Exit" /></button>
-          <div class="formLogo">
-            <img src="./logo.png" alt="EVSU logo" />
-            <h2>Log in</h2>
-          </div>
-          <input name="email" type="email" placeholder="Email" />
-          <input name="password" type="password" placeholder="Password" />
-          <button>Log in</button>
-          <p id="logMsg" class="message"></p>
-          <a href="#" id="toRegister">Create an account</a>
-        </form>
-      </section>
-      <section id="welcome" class="screen hidden">
-        <h2 id="welcomeText"></h2>
-        <button id="logout">Log out</button>
-      </section>
-    </div>
+    <section id="login" class="overlay hidden">
+      <form id="logForm" class="card">
+        <button id="exit2" type="button">
+          <img src="./x.svg" alt="Exit" />
+        </button>
+        <div class="formLogo">
+          <img src="./logo.png" alt="EVSU logo" />
+          <h2>Log in</h2>
+        </div>
+        <input name="email" type="email" placeholder="Email" />
+        <input name="password" type="password" placeholder="Password" />
+        <button>Log in</button>
+        <p id="logMsg" class="message"></p>
+        <a href="#" id="toRegister">Create an account</a>
+      </form>
+    </section>
+    <section id="welcome" class="screen hidden">
+      <h2 id="welcomeText"></h2>
+      <button id="logout">Log out</button>
+    </section>
+
+    <section id="splash" class="screen hidden">
+      <h1 class="splashlogo">EVSU Notice Board</h1>
+      <div class="loader"></div>
+    </section>
     <script type="module" src="./main.js"></script>
   </body>
 </html>
