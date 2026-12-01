@@ -4,6 +4,10 @@ const getUsers = () => {
   return JSON.parse(raw) ?? [];
 };
 
+const splashScreen = document.querySelector("#splashOverlay");
+splashScreen.classList.remove("hidden");
+setTimeout(() => splashScreen.classList.add("hidden"), 2000);
+
 const section = document.querySelector("#notices");
 render(notices);
 
