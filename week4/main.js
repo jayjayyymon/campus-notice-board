@@ -164,9 +164,3 @@ toggle.onclick = () => {
   const dark = root.dataset.theme === "dark";
   setTheme(dark ? "light" : "dark");
 };
-//TO DO:
-//Add hidden class to splash and home screen
-//Hide home screen and show splash
-//afterwards, show screen and hide splash after a delay
-//add dark/light mode toggle
-//submit
