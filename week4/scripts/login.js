@@ -23,5 +23,5 @@ form.addEventListener("submit", (event) => {
   }
 
   sessionStorage.setItem("user", JSON.stringify(user)); // forgotten when the tab closes
-  location.href = "week4.html";
+  location.href = "index.html";
 });

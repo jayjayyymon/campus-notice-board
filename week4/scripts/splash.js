@@ -3,7 +3,7 @@
 const user = JSON.parse(sessionStorage.getItem("user") || "null");
 
 if (user) {
-  location.href = "week4.html";
+  location.href = "index.html";
 } else {
   setTimeout(() => {
     document.querySelector("#loading").hidden = true;
