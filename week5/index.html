@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./styles/styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <img
+          src="./images/logo.png"
+          alt="Lloren Elem. School Logo"
+          height="75px"
+          width="75px"
+        />
+        <h1>LLOREN ELEMENTARY SCHOOL</h1>
+      </div>
+      <nav class="navbar">
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#About">About</a></li>
+          <li><a href="#Contact">Contact Us</a></li>
+          <li><a href="#postNotice" id="btnPostNotice">Post a Notice</a></li>
+          <li class="search">
+            <input id="search" placeholder="Search notices..." />
+          </li>
+          <li class="accent-link" id="logout">
+            <a href="./login.html">Log Out</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <div class="main-container">
+      <main>
+        <h2>Notices</h2>
+        <section id="notices"></section>
+        <h2>Posts</h2>
+        <section class="posts">
+          <p id="status"></p>
+          <div id="posts" class="notices"></div>
+        </section>
+        <section id="postNotice">
+          <h2>Post a notice</h2>
+          <form action="#" method="post">
+            <p>
+              <label for="title">Title</label><br />
+              <input
+                type="text"
+                id="title"
+                name="title"
+                required
+                maxlength="100"
+              />
+            </p>
+            <p>
+              <label for="category">Category</label><br />
+              <select id="category" name="category">
+                <option value="academic">Academic</option>
+                <option value="event">Event</option>
+                <option value="general">General</option>
+              </select>
+            </p>
+            <p>
+              <label for="date">Date</label><br />
+              <input type="date" id="date" name="date" />
+            </p>
+            <p>
+              <label for="message">Message</label><br />
+              <textarea
+                id="message"
+                name="message"
+                rows="4"
+                required
+              ></textarea>
+            </p>
+            <p>
+              <label for="email">Your email</label><br />
+              <input type="email" id="email" name="email" required />
+            </p>
+            <button type="submit" onclick="showPostNotice()">
+              Post notice
+            </button>
+          </form>
+        </section>
+      </main>
+
+      <aside>
+        <div class="deadlineContainer">
+          <h2>Upcoming Deadlines</h2>
+          <section id="deadlines">
+            <div class="activites">
+              <h3>ACTIVITY</h3>
+              <p>Enrollment Deadline</p>
+              <p>Foundation Day</p>
+            </div>
+            <div class="date">
+              <h3>DATE</h3>
+              <p>20 June</p>
+              <p>14 Dec</p>
+            </div>
+          </section>
+        </div>
+      </aside>
+    </div>
+
+    <footer>Lloren Elementary School</footer>
+    <script type="module" src="./scripts/main.js"></script>
+  </body>
+</html>

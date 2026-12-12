@@ -1,0 +1,232 @@
+@import url("https://googleapis.com");
+:root {
+  --primary: #3d37a0;
+  --primary-dock: #232061;
+  --bg: #121028;
+  --surface: #1c1a3a;
+  --text: #f0eeff;
+  --text-muted: #b3afd6;
+  --border: #342f66;
+  --accent: #ffd200;
+  --accent-soft: #3a3208;
+  --link: #b8b3ff;
+  --green: #2e9a55;
+  --orange: #e8741c;
+  --badge-gray: #8a86b0;
+}
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  color: var(--text);
+  font-family: Poppins, sans-serif;
+}
+
+.main-container {
+  padding: 0 min(7em, 8%);
+  display: grid;
+  grid-template-columns: 1fr 350px;
+  grid-template-rows: 1fr auto;
+  grid-template-areas:
+    "main aside"
+    "footer footer";
+}
+body {
+  min-height: 100vh;
+  min-height: 100dvh;
+  background-color: var(--bg);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: "Times New Roman", Times, serif;
+}
+
+.logo,
+nav {
+  padding: 0 min(7em, 8%);
+}
+
+nav {
+  border-bottom: 1px solid var(--border);
+  margin-top: 5px;
+}
+
+header {
+  background-color: var(--bg);
+  grid-area: navbar;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+}
+
+nav a {
+  display: flex;
+  color: var(--text);
+  text-decoration: none;
+  padding: 1em 2em;
+}
+nav a:hover {
+  background-color: var(--surface);
+}
+
+.accent-link {
+  background-color: var(--primary);
+  margin-left: 1rem;
+}
+
+.search {
+  margin: auto 0;
+  margin-left: auto;
+  font-size: 0.9rem;
+}
+
+main {
+  padding-top: 3em;
+  margin-right: 2rem;
+  grid-area: main;
+}
+
+aside {
+  grid-area: aside;
+  padding-top: 3em;
+}
+
+footer {
+  grid-area: footer;
+}
+
+#notices {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin: 1rem 0;
+}
+.notice {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  background-color: var(--surface);
+  border: solid 1px var(--border);
+  padding: 1rem;
+  border-radius: 10px;
+}
+
+.meta {
+  color: var(--text-muted);
+}
+
+.notice .tag {
+  background-color: var(--accent);
+  padding: 5px;
+  font-size: 0.9rem;
+  border-radius: 10px;
+  color: var(--bg);
+  margin-left: 1em;
+}
+
+.notice p {
+  line-height: 1.5em;
+}
+
+aside h2 {
+  text-align: center;
+}
+
+#postNotice {
+  padding: 1em;
+  background-color: var(--bg);
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  margin: 3em 0;
+}
+
+#postNotice form {
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+}
+
+#postNotice h2 {
+  text-align: center;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  font: inherit;
+  background-color: var(--link);
+}
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid var(--accent);
+}
+
+button {
+  background: var(--primary);
+  color: white;
+  border: 0;
+  border-radius: 10px;
+  padding: 1em;
+  margin-top: 1em;
+  font: inherit;
+  cursor: pointer;
+}
+button:hover {
+  background: #163b69;
+}
+
+/*
+  TODO:
+  Make p in table wrap 
+*/
+
+#deadlines {
+  background-color: var(--primary-dark);
+  border: solid 1px var(--border);
+  padding: 1rem;
+  margin: 1rem 0;
+  border-radius: 10px;
+  font-family: "Courier New", Courier, monospace;
+  display: flex;
+  line-height: 1.5em;
+}
+
+#deadlines .activites {
+  margin-right: auto;
+}
+
+#deadlines .date {
+  padding-left: 1em;
+}
+
+#deadlines .date h3 {
+  text-align: center;
+}
+
+#deadlines h3 {
+  margin-bottom: 0.5em;
+}
+
+footer {
+  text-align: center;
+  border-top: 1px solid var(--border);
+  color: var(--text-muted);
+  padding: 0.5em;
+}
+
+#posts .notice {
+  margin: 1em 0;
+}

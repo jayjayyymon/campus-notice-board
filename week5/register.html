@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Register | Campus Notices Board</title>
+    <link rel="stylesheet" href="./styles/auth.css" />
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <img
+          src="./images/logo.png"
+          alt="Lloren Elem. School Logo"
+          height="75px"
+          width="75px"
+        />
+        <h1>LLOREN ELEMENTARY SCHOOL</h1>
+      </div>
+    </header>
+    <main>
+      <h1>Register</h1>
+      <form id="register" novalidate>
+        <label>Name <input name="name" autocomplete="name" /></label>
+        <label
+          >Email <input name="email" type="email" autocomplete="email"
+        /></label>
+        <label
+          >Password
+          <input name="password" type="password" autocomplete="new-password"
+        /></label>
+        <label
+          >Confirm password
+          <input name="confirm" type="password" autocomplete="new-password"
+        /></label>
+        <p id="message" class="error" role="alert"></p>
+        <button class="btn" type="submit">Create account</button>
+      </form>
+      <p class="end">Already registered? <a href="login.html">Log in</a></p>
+    </main>
+    <script src="./scripts/register.js"></script>
+  </body>
+</html>
