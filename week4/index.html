@@ -23,6 +23,9 @@
           <li><a href="#About">About</a></li>
           <li><a href="#Contact">Contact Us</a></li>
           <li><a href="#postNotice" id="btnPostNotice">Post a Notice</a></li>
+          <li class="search">
+            <input id="search" placeholder="Search notices..." />
+          </li>
           <li class="accent-link" id="logout">
             <a href="./login.html">Log Out</a>
           </li>
@@ -33,40 +36,7 @@
     <div class="main-container">
       <main>
         <h2>Notices</h2>
-        <section id="notices">
-          <article class="notice">
-            <h2>Library hours extended</h2>
-            <p class="meta">
-              <time datetime="2026-10-12">12 October 2026</time> ·
-              <span class="tag">Academic</span>
-            </p>
-            <p>The library stays open until 9 PM during midterm week.</p>
-          </article>
-          <article class="notice">
-            <h2>Ched TDP is now open</h2>
-            <p class="meta">
-              <time datetime="2026-10-28">28 October 2026</time> ·
-              <span class="tag">Scholarship</span>
-            </p>
-            <p>
-              The CHED Tulong Dunong Program has opened its application slots to
-              EVSU Students
-            </p>
-          </article>
-
-          <article class="notice">
-            <h2>University Meet is near</h2>
-            <p class="meta">
-              <time datetime="2026-11-15">15 November 2026</time> ·
-              <span class="tag">Sports</span>
-            </p>
-            <p>
-              The EVSU University Meet is coming and it will be hosted in Ormoc
-              Campus!
-            </p>
-          </article>
-        </section>
-
+        <section id="notices"></section>
         <section id="postNotice">
           <h2>Post a notice</h2>
           <form action="#" method="post">
@@ -132,6 +102,6 @@
     </div>
 
     <footer>Lloren Elementary School</footer>
-    <script src="./scripts/main.js" module></script>
+    <script type="module" src="./scripts/main.js"></script>
   </body>
 </html>

@@ -46,10 +46,7 @@ main {
 .end a {
   color: var(--accent);
 }
-.splash main {
-  background: transparent;
-  box-shadow: none;
-}
+
 .bar {
   height: 8px;
   background: #dbe7e1;
@@ -157,4 +154,21 @@ nav a:hover {
 
 .accent-link {
   background-color: var(--primary);
+}
+
+.splash header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.btn {
+  width: 100%;
+  background: var(--primary);
+  border-radius: 10px;
+  margin: 1em 0;
+}
+
+.btn.alt {
+  background-color: var(--primary-dock);
 }
