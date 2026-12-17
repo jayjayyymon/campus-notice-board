@@ -1,4 +1,4 @@
-@import url("https://googleapis.com");
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
 
 :root {
   --primary: #3d37a0;
@@ -21,20 +21,28 @@
   margin: 0;
   padding: 0;
 }
+[hidden] {
+  display: none !important;
+}
+
 body {
   font-family: Poppins, sans-serif;
+  line-height: 1.5;
   min-height: 100vh;
-  display: grid;
+  min-height: 100dvh;
   display: flex;
   flex-direction: column;
   background-color: var(--bg);
   color: var(--text);
 }
+header {
+  padding: 1rem;
+}
 main {
-  margin: 2em;
+  margin: 2rem auto;
   align-self: center;
-  width: min(26rem, 92vw);
-  padding: 2rem;
+  width: min(26rem, calc(100% - 2rem));
+  padding: clamp(1.25rem, 4vw, 2rem);
   background: var(--surface);
   border-radius: 12px;
   box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
@@ -42,6 +50,7 @@ main {
 }
 .end {
   margin-top: 1em;
+  overflow-wrap: anywhere;
 }
 .end a {
   color: var(--accent);
@@ -69,10 +78,11 @@ input,
 select,
 textarea {
   width: 100%;
-  padding: 8px;
+  padding: 8px 10px;
   border: 1px solid var(--border);
   border-radius: 10px;
   font: inherit;
+  color: var(--bg);
   background-color: var(--link);
 }
 input:focus,
@@ -89,7 +99,7 @@ button {
   padding: 1em;
   font: inherit;
   cursor: pointer;
-  margin-top: -1em;
+  margin-top: 0;
 }
 button:hover {
   background: #163b69;
@@ -113,8 +123,20 @@ button:hover {
   font-family: "Times New Roman", Times, serif;
 }
 
+.logo img {
+  width: 75px;
+  height: 75px;
+  flex-shrink: 0;
+}
+
+.logo h1 {
+  font-size: clamp(1.1rem, 3.5vw, 2rem);
+  line-height: 1.2;
+}
+
 main h1 {
   text-align: center;
+  margin-bottom: 0.5rem;
 }
 form {
   display: flex;
@@ -160,13 +182,38 @@ nav a:hover {
   display: flex;
   flex-direction: column;
   align-items: center;
+  gap: 0.5rem;
+  text-align: center;
+}
+
+.splash header h1 {
+  font-family: Poppins, sans-serif;
+  font-size: clamp(1.25rem, 4vw, 2rem);
+  line-height: 1.2;
+}
+
+.splash main p {
+  margin-bottom: 1rem;
+}
+
+.splash #choices {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-top: 1rem;
+  border: 0;
 }
 
 .btn {
+  display: block;
   width: 100%;
   background: var(--primary);
   border-radius: 10px;
-  margin: 1em 0;
+  margin: 0;
+  text-align: center;
+  text-decoration: none;
+  color: white;
+  padding: 1em;
 }
 
 .btn.alt {

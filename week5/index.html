@@ -17,14 +17,37 @@
         />
         <h1>LLOREN ELEMENTARY SCHOOL</h1>
       </div>
-      <nav class="navbar">
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        type="button"
+        aria-label="Open menu"
+        aria-controls="mainNav"
+        aria-expanded="false"
+      >
+        &#9776;
+      </button>
+      <nav class="navbar" id="mainNav" aria-label="Main navigation">
+        <button
+          class="nav-close"
+          id="navClose"
+          type="button"
+          aria-label="Close menu"
+        >
+          &times;
+        </button>
         <ul>
           <li><a href="#">Home</a></li>
           <li><a href="#About">About</a></li>
           <li><a href="#Contact">Contact Us</a></li>
           <li><a href="#postNotice" id="btnPostNotice">Post a Notice</a></li>
           <li class="search">
-            <input id="search" placeholder="Search notices..." />
+            <input
+              id="search"
+              type="search"
+              placeholder="Search notices..."
+              aria-label="Search notices"
+            />
           </li>
           <li class="accent-link" id="logout">
             <a href="./login.html">Log Out</a>
@@ -32,6 +55,7 @@
         </ul>
       </nav>
     </header>
+    <div class="nav-overlay" id="navOverlay"></div>
 
     <div class="main-container">
       <main>
@@ -44,9 +68,9 @@
         </section>
         <section id="postNotice">
           <h2>Post a notice</h2>
-          <form action="#" method="post">
+          <form action="#" method="post" id="noticeForm">
             <p>
-              <label for="title">Title</label><br />
+              <label for="title">Title</label>
               <input
                 type="text"
                 id="title"
@@ -56,7 +80,7 @@
               />
             </p>
             <p>
-              <label for="category">Category</label><br />
+              <label for="category">Category</label>
               <select id="category" name="category">
                 <option value="academic">Academic</option>
                 <option value="event">Event</option>
@@ -64,11 +88,11 @@
               </select>
             </p>
             <p>
-              <label for="date">Date</label><br />
+              <label for="date">Date</label>
               <input type="date" id="date" name="date" />
             </p>
             <p>
-              <label for="message">Message</label><br />
+              <label for="message">Message</label>
               <textarea
                 id="message"
                 name="message"
@@ -77,10 +101,10 @@
               ></textarea>
             </p>
             <p>
-              <label for="email">Your email</label><br />
+              <label for="email">Your email</label>
               <input type="email" id="email" name="email" required />
             </p>
-            <button type="submit" onclick="showPostNotice()">
+            <button type="submit">
               Post notice
             </button>
           </form>
