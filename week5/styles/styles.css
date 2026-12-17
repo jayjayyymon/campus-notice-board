@@ -189,7 +189,7 @@ aside h2 {
   background-color: var(--surface);
   border-radius: 10px;
   border: 1px solid var(--border);
-  margin: 0 0 3rem;
+  margin: 3rem 0;
 }
 
 #postNotice h2 {
